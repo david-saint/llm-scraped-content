@@ -1,0 +1,8 @@
+{
+  "track_id": "scraper_v4_20260114",
+  "type": "feature",
+  "status": "new",
+  "created_at": "2026-01-14T12:00:00Z",
+  "updated_at": "2026-01-14T12:00:00Z",
+  "description": "Build the core scraper and generator to produce llms.txt and llms-full.txt from the React Native Reanimated v4 documentation."
+}

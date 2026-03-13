@@ -1,0 +1,9 @@
+{
+	"id": "n4tPQmZvu7hk2OA",
+	"json": "{\"id\":\"n4tPQmZvu7hk2OA\",\"url\":\"https://docs.swmansion.com/react-native-reanimated/docs/reanimated-babel-plugin/about\",\"loadedUrl\":\"https://docs.swmansion.com/react-native-reanimated/docs/reanimated-babel-plugin/about/\",\"uniqueKey\":\"https://docs.swmansion.com/react-native-reanimated/docs/reanimated-babel-plugin/about\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"__crawlee\":{\"crawlDepth\":2,\"state\":4}},\"handledAt\":\"2026-01-14T10:14:13.216Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://docs.swmansion.com/react-native-reanimated/docs/reanimated-babel-plugin/about",
+	"url": "https://docs.swmansion.com/react-native-reanimated/docs/reanimated-babel-plugin/about"
+}
